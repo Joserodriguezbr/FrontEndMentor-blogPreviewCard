@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* /////////////////////////// General */
+
+body {
+  height: 100vh;
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  background-color: hsl(47, 88%, 63%);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* /////////////////////////// Figure Card */
+
+.card_profile {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  width: 384px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  border: 1px solid #000;
+  box-shadow: 7px 7px 0px 0px rgba(0, 0, 0, 1);
+}
+
+/* /////////////////////////// Card Image */
+
+.card_profile-img {
+  height: 200px;
+  width: 336px;
+  border-radius: 10px;
+}
+
+/* /////////////////////////// Card Content */
+
+.card_content {
+  padding: 24px 0;
+  width: 336px;
+}
+
+.category {
+  font-weight: bold;
+  display: inline-block;
+  background-color: hsl(47, 88%, 63%);
+  border-radius: 4px;
+  padding: 4px 12px;
+  margin-bottom: 12px;
+}
+
+.published-date {
+  padding-bottom: 12px;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.description {
+  color: hsl(0, 0%, 42%);
+  line-height: 22px;
+}
+
+/* /////////////////////////// Card Author */
+
+.author_data {
+  width: 100%;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+.profile-picture {
+  width: 32px;
+  margin-right: 10px;
+}
+
+.author-name {
+  font-weight: 800;
+}
+
+/* /////////////////////////// Attribution */
+
+.attribution {
+  position: absolute;
+  bottom: 12px;
+  font-size: 14px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  text-decoration: none;
+  font-weight: bold;
+}
