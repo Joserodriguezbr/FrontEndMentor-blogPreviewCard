@@ -66,6 +66,11 @@ body {
   margin-bottom: 12px;
 }
 
+.title:hover {
+  color: hsl(47, 88%, 63%);
+  cursor: pointer;
+}
+
 .description {
   color: hsl(0, 0%, 42%);
   line-height: 22px;
